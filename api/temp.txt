@@ -1,0 +1,63 @@
+/////from drizzle tutorial, index.ts
+import 'dotenv/config';
+import { drizzle } from 'drizzle-orm/node-postgres';
+import { eq } from 'drizzle-orm';
+import { itemsTable } from './db/schema';
+  
+const db = drizzle(process.env.DATABASE_URL!);
+
+async function main() {
+  const item: typeof itemsTable.$inferInsert = {
+    name: "Vladmir's Offering",
+    icon: "",
+    components: [ "Buckler", "Ring of Basilius", "Morbid Mask", "Blades of Attack" ],
+    recipeCost: null,
+    purchaseable: true,
+    active: true,
+  };
+
+  await db.insert(itemsTable).values(item);
+  console.log('New item created!')
+
+  const items = await db.select().from(itemsTable);
+  console.log('Getting all items from the database: ', items)
+
+  /*
+  const soughtItem: typeof itemsTable.$inferInsert = {
+    name: "Vladmir's Offering"
+  };
+  */
+
+  await db
+    .update(itemsTable)
+    .set({
+      active: false,
+    })
+    .where(eq(itemsTable.name, item.name));
+  console.log('User info updated!')
+
+  console.log('Getting all items from the database: ', items)
+
+  await db.delete(itemsTable).where(eq(itemsTable.name, item.name));
+  console.log('User deleted!')
+
+
+}
+
+main();
+
+////item db schema
+Item database:
+item ID icon (non-null, unique)
+name icon (non-null)
+icon (non-null)
+cost if basic (encodes basicness and cost) [nullable]
+components array [nullable]
+recipe cost [nullable]
+active (in-game?) [non-nullable]
+
+item+:
+item stats
+abilities (active/passive)
+lore/fluff text [null]
+secret shop or not
