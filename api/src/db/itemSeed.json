@@ -1,1550 +1,3739 @@
 [
   {
+    "id": 1,
     "name": "Band of Elvenskin",
-    "icon": "",
-    "basicCost": 450,
+    "icon": "band_of_elvenskin.png",
+    "cost": 450,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      71,
+      169
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+6 Agility"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A tensile fabric often used for its light weight and ease of movement."
   },
   {
+    "id": 2,
     "name": "Belt of Strength",
-    "icon": "",
-    "basicCost": 450,
+    "icon": "belt_of_strength.png",
+    "cost": 450,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      74,
+      80,
+      147,
+      150,
+      164
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+6 Strength"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A valued accessory for improving vitality."
   },
   {
+    "id": 3,
     "name": "Blade of Alacrity",
-    "icon": "",
-    "basicCost": 1000,
+    "icon": "blade_of_alacrity.png",
+    "cost": 1000,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      96,
+      136,
+      150,
+      167,
+      169
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+10 Agility"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A long blade imbued with time magic."
   },
   {
+    "id": 4,
     "name": "Circlet",
-    "icon": "",
-    "basicCost": 155,
+    "icon": "circlet.png",
+    "cost": 155,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      63,
+      69,
+      77,
+      93
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+2 All Attributes"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "An elegant circlet designed for human princesses."
   },
   {
+    "id": 5,
     "name": "Crown",
-    "icon": "",
-    "basicCost": 450,
+    "icon": "crown.png",
+    "cost": 450,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      84,
+      99,
+      105,
+      118,
+      122
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+4 All Attributes"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A stately crown created to ensure a well-meaning but ungifted heir could fend off usurpers and govern with a strong hand."
   },
   {
+    "id": 6,
     "name": "Diadem",
-    "icon": "",
-    "basicCost": 1000,
+    "icon": "diadem.png",
+    "cost": 1000,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      91,
+      152,
+      160,
+      163
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+6 All Attributes"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A crown that can never be removed."
   },
   {
+    "id": 7,
     "name": "Gauntlets of Strength",
-    "icon": "",
-    "basicCost": 140,
+    "icon": "gauntlets_of_strength.png",
+    "cost": 140,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      63,
+      76
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+3 Strength"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Studded leather gloves that add brute strength."
   },
   {
+    "id": 8,
     "name": "Iron Branch",
-    "icon": "",
-    "basicCost": 55,
+    "icon": "iron_branch.png",
+    "cost": 55,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      66
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+1 All Attributes"
+    ],
+    "active": [
+      "Plant Tree"
+    ],
+    "passive": null,
+    "fluff": "A seemingly ordinary branch, its ironlike qualities are bestowed upon the bearer."
   },
   {
+    "id": 9,
     "name": "Mantle of Intelligence",
-    "icon": "",
-    "basicCost": 140,
+    "icon": "mantle_of_intelligence.png",
+    "cost": 140,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      69
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+3 Intelligence"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A beautiful sapphire mantle worn by generations of queens."
   },
   {
+    "id": 10,
     "name": "Ogre Axe",
-    "icon": "",
-    "basicCost": 1000,
+    "icon": "ogre_axe.png",
+    "cost": 1000,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      96,
+      115,
+      151,
+      164
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+10 Strength"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "You grow stronger just by holding it."
   },
   {
+    "id": 11,
     "name": "Robe of the Magi",
-    "icon": "",
-    "basicCost": 450,
+    "icon": "robe_of_the_magi.png",
+    "cost": 450,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      70,
+      128,
+      136,
+      156
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+6 Intelligence"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "This robe corrupts the soul of the user, but provides wisdom in return."
   },
   {
+    "id": 12,
     "name": "Slippers of Agility",
-    "icon": "",
-    "basicCost": 140,
+    "icon": "slippers_of_agility.png",
+    "cost": 140,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      77
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+3 Agility"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Light boots made from spider skin that tingles your senses."
   },
   {
+    "id": 13,
     "name": "Staff of Wizardry",
-    "icon": "",
-    "basicCost": 1000,
+    "icon": "staff_of_wizardry.png",
+    "cost": 1000,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      96,
+      101,
+      102,
+      109,
+      156
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+10 Intelligence"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A staff of magical powers passed down from the eldest mages."
   },
   {
+    "id": 14,
     "name": "Blades of Attack",
-    "icon": "",
-    "basicCost": 450,
+    "icon": "blades_of_attack.png",
+    "cost": 450,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      64,
+      73,
+      94,
+      113,
+      133,
+      139
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+9 Damage"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "The damage of these small, concealable blades should not be underestimated."
   },
   {
+    "id": 15,
     "name": "Blitz Knuckles",
-    "icon": "",
-    "basicCost": 1000,
+    "icon": "blitz_knuckles.png",
+    "cost": 1000,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      70,
+      140,
+      145
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+35 Attack Speed"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "An underground arcanist's update of a back-alley classic."
   },
   {
+    "id": 16,
     "name": "Broadsword",
-    "icon": "",
-    "basicCost": 1000,
+    "icon": "broadsword.png",
+    "cost": 1000,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      67,
+      116,
+      130,
+      151,
+      167
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+15 Damage"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "The classic weapon of choice for knights, this blade is sturdy and reliable for slaying enemies."
   },
   {
+    "id": 17,
     "name": "Chainmail",
-    "icon": "",
-    "basicCost": 500,
+    "icon": "chainmail.png",
+    "cost": 500,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      73,
+      81,
+      85,
+      86,
+      90,
+      148
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+4 Armor"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A medium weave of metal chains."
   },
   {
+    "id": 18,
     "name": "Claymore",
-    "icon": "",
-    "basicCost": 1350,
+    "icon": "claymore.png",
+    "cost": 1350,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      107,
+      132,
+      133,
+      145,
+      166
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+20 Damage"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A sword that can cut through armor, it's a commonly chosen first weapon for budding swordsmen."
   },
   {
+    "id": 19,
     "name": "Gloves of Haste",
-    "icon": "",
-    "basicCost": 450,
+    "icon": "gloves_of_haste.png",
+    "cost": 450,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      65,
+      74,
+      113,
+      159
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+20 Attack Speed"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A pair of magical gloves that seems to render weapons weightless."
   },
   {
+    "id": 20,
     "name": "Helm of Iron Will",
-    "icon": "",
-    "basicCost": 975,
+    "icon": "helm_of_iron_will.png",
+    "cost": 975,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      113,
+      119,
+      122
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+4 Armor",
+      "+4 Health Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "The helmet of a legendary warrior who fell in battle."
   },
   {
+    "id": 21,
     "name": "Infused Raindrops",
-    "icon": "",
-    "basicCost": 225,
+    "icon": "infused_raindrops.png",
+    "cost": 225,
     "components": null,
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+0.8 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Magical Damage Block"
+    ],
+    "fluff": "Elemental protection from magical assaults."
   },
   {
+    "id": 22,
     "name": "Javelin",
-    "icon": "",
-    "basicCost": 900,
+    "icon": "javelin.png",
+    "cost": 900,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      131,
+      140,
+      159
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": null,
+    "passive": [
+      "Pierce"
+    ],
+    "fluff": "A rather typical spear that can sometimes pierce through an enemy's armor when used to attack."
   },
   {
+    "id": 23,
     "name": "Mithril Hammer",
-    "icon": "",
-    "basicCost": 1600,
+    "icon": "mithril_hammer.png",
+    "cost": 1600,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      115,
+      135,
+      147,
+      159
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+24 Damage"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A hammer forged of pure mithril."
   },
   {
+    "id": 24,
     "name": "Orb of Blight",
-    "icon": "",
-    "basicCost": 300,
+    "icon": "orb_of_blight.png",
+    "cost": 300,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      71,
+      85,
+      135
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": null,
+    "passive": [
+      "Lesser Corruption"
+    ],
+    "fluff": "An unnerving stone unearthed beneath the Fields of Endless Carnage."
   },
   {
+    "id": 25,
     "name": "Orb of Frost",
-    "icon": "",
-    "basicCost": 300,
+    "icon": "orb_of_frost.png",
+    "cost": 300,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      71,
+      120
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": null,
+    "passive": [
+      "Frost"
+    ],
+    "fluff": "Slowly growing since the universe began, it will envelop everything when it ends."
   },
   {
+    "id": 26,
     "name": "Orb of Venom",
-    "icon": "",
-    "basicCost": 350,
+    "icon": "orb_of_venom.png",
+    "cost": 350,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      139,
+      148,
+      155
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": null,
+    "passive": [
+      "Poison Attack"
+    ],
+    "fluff": "Envenoms your veapon with the venom of a venomous viper."
   },
   {
+    "id": 27,
     "name": "Quelling Blade",
-    "icon": "",
-    "basicCost": 100,
+    "icon": "quelling_blade.png",
+    "cost": 100,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      130
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": [
+      "Chop Tree"
+    ],
+    "passive": [
+      "Quell"
+    ],
+    "fluff": "The axe of a fallen gnome, it allows you to effectively maneuver the forest."
   },
   {
+    "id": 28,
     "name": "Ring of Protection",
-    "icon": "",
-    "basicCost": 175,
+    "icon": "ring_of_protection.png",
+    "cost": 175,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      76,
+      87,
+      93,
+      117
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+2 Armor"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A glimmering ring that defends its bearer."
   },
   {
+    "id": 29,
     "name": "Splintmail",
-    "icon": "",
-    "basicCost": 950,
+    "icon": "splintmail.png",
+    "cost": 950,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      116,
+      126,
+      141,
+      153
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+7 Armor"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 30,
     "name": "Blink Dagger",
-    "icon": "",
-    "basicCost": 2250,
+    "icon": "blink_dagger.png",
+    "cost": 2250,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      149,
+      162,
+      168
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": [
+      "Blink"
+    ],
+    "passive": null,
+    "fluff": "The fabled dagger used by the fastest assassin ever to walk the lands."
   },
   {
+    "id": 31,
     "name": "Boots of Speed",
-    "icon": "",
-    "basicCost": 500,
+    "icon": "boots_of_speed.png",
+    "cost": 500,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      62,
+      73,
+      74,
+      78,
+      92
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+45 Movement Speed"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Fleet footwear, increasing movement."
   },
   {
+    "id": 32,
     "name": "Chasm Stone",
-    "icon": "",
-    "basicCost": 800,
+    "icon": "chasm_stone.png",
+    "cost": 800,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      103,
+      126
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+40 Area of Effect"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 33,
     "name": "Cloak",
-    "icon": "",
-    "basicCost": 900,
+    "icon": "cloak.png",
+    "cost": 900,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      88,
+      139
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+18% Magic Resistance"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A cloak made of a magical material that works to dispel any magic cast on it."
   },
   {
+    "id": 34,
     "name": "Fluffy Hat",
-    "icon": "",
-    "basicCost": 250,
+    "icon": "fluffy_hat.png",
+    "cost": 250,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      64,
+      87,
+      102,
+      128
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+125 Health"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Fine and functional foppery for the fashion-forward fighter."
   },
   {
+    "id": 35,
     "name": "Gem of True Sight",
-    "icon": "",
-    "basicCost": 900,
+    "icon": "gem_of_true_sight.png",
+    "cost": 900,
     "components": null,
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": [
+      "Reveal"
+    ],
+    "passive": [
+      "True Sight",
+      "Everlasting"
+    ],
+    "fluff": "Not one thrall creature of the depths,\r\nNor spirit bound in drowning's keep,\r\nNor Maelrawn the Tentacular,\r\nShall rest till seas, gem comes to sleep."
   },
   {
+    "id": 36,
     "name": "Ghost Scepter",
-    "icon": "",
-    "basicCost": 1500,
+    "icon": "ghost_scepter.png",
+    "cost": 1500,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      98,
+      100
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+5 All Attributes"
+    ],
+    "active": [
+      "Ghost Form"
+    ],
+    "passive": null,
+    "fluff": "Imbues the wielder with a ghostly presence, allowing them to evade physical damage."
   },
   {
+    "id": 37,
     "name": "Magic Stick",
-    "icon": "",
-    "basicCost": 200,
+    "icon": "magic_stick.png",
+    "cost": 200,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      66
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": [
+      "Energy Charge"
+    ],
+    "passive": null,
+    "fluff": "A simple wand used to channel magic energies, it is favored by apprentice wizards and great warlocks alike."
   },
   {
+    "id": 38,
     "name": "Morbid Mask",
-    "icon": "",
-    "basicCost": 900,
+    "icon": "morbid_mask.png",
+    "cost": 900,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      67,
+      94,
+      166
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": null,
+    "passive": [
+      "Lifesteal"
+    ],
+    "fluff": "A mask that drains the energy of those caught in its gaze."
   },
   {
+    "id": 39,
     "name": "Ring of Health",
-    "icon": "",
-    "basicCost": 700,
+    "icon": "ring_of_health.png",
+    "cost": 700,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      72,
+      127,
+      153
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+4.5 Health Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A shiny ring found beneath a fat halfling's corpse."
   },
   {
+    "id": 40,
     "name": "Ring of Regen",
-    "icon": "",
-    "basicCost": 175,
+    "icon": "ring_of_regen.png",
+    "cost": 175,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      83,
+      92
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+1.25 Health Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "This ring is considered a good luck charm among the Gnomes."
   },
   {
+    "id": 41,
     "name": "Sage's Mask",
-    "icon": "",
-    "basicCost": 175,
+    "icon": "sages_mask.png",
+    "cost": 175,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      64,
+      70,
+      85,
+      89,
+      93
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+0.7 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A mask commonly used by mages and warlocks for various rituals."
   },
   {
+    "id": 42,
     "name": "Shadow Amulet",
-    "icon": "",
-    "basicCost": 900,
+    "icon": "shadow_amulet.png",
+    "cost": 900,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      104,
+      145
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": [
+      "Fade"
+    ],
+    "passive": null,
+    "fluff": "A small talisman that clouds the senses of one's enemies when held perfectly still."
   },
   {
+    "id": 43,
     "name": "Shawl",
-    "icon": "",
-    "basicCost": 450,
+    "icon": "shawl.png",
+    "cost": 450,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      88,
+      104,
+      118
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+10% Magic Resistance"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 44,
     "name": "Void Stone",
-    "icon": "",
-    "basicCost": 700,
+    "icon": "void_stone.png",
+    "cost": 700,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      72,
+      95,
+      101,
+      151
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+1.75 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Jewelry that was once used to channel nether realm magic, this ring pulses with energy."
   },
   {
+    "id": 45,
     "name": "Voodoo Mask",
-    "icon": "",
-    "basicCost": 650,
+    "icon": "voodoo_mask.png",
+    "cost": 650,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      128,
+      144
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": null,
+    "passive": [
+      "Spell Lifesteal"
+    ],
+    "fluff": "A mask tuned to sip the arcane bindings that pass between caster and foe."
   },
   {
+    "id": 46,
     "name": "Wind Lace",
-    "icon": "",
-    "basicCost": 225,
+    "icon": "wind_lace.png",
+    "cost": 225,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      80,
+      90,
+      92,
+      101
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+15 Movement Speed"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Hasten to battle on wind-touched heels."
   },
   {
+    "id": 47,
     "name": "Wizard Hat",
-    "icon": "",
-    "basicCost": 250,
+    "icon": "wizard_hat.png",
+    "cost": 250,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      78,
+      81,
+      87,
+      99
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+125 Mana"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 48,
     "name": "Demon Edge",
-    "icon": "",
-    "basicCost": 2200,
+    "icon": "demon_edge.png",
+    "cost": 2200,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      134,
+      138,
+      140,
+      146
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+40 Damage"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "One of the oldest weapons forged by the Demon-Smith Abzidian, it killed its maker when he tested its edge."
   },
   {
+    "id": 49,
     "name": "Eaglesong",
-    "icon": "",
-    "basicCost": 2800,
+    "icon": "eaglesong.png",
+    "cost": 2800,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      132,
+      137,
+      168
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+25 Agility"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Capturing the majestic call of an eagle, this mystical horn brings limitless dexterity to those who hear it."
   },
   {
+    "id": 50,
     "name": "Energy Booster",
-    "icon": "",
-    "basicCost": 800,
+    "icon": "energy_booster.png",
+    "cost": 800,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      75,
+      95,
+      112,
+      125
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+250 Mana"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "This lapis gemstone is commonly added to the collection of wizards seeking to improve their presence in combat."
   },
   {
+    "id": 51,
     "name": "Hyperstone",
-    "icon": "",
-    "basicCost": 2000,
+    "icon": "hyperstone.png",
+    "cost": 2000,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      68,
+      114,
+      161
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+60 Attack Speed"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A mystical, carved stone that boosts the fervor of the holder."
   },
   {
+    "id": 52,
     "name": "Mystic Staff",
-    "icon": "",
-    "basicCost": 2800,
+    "icon": "mystic_staff.png",
+    "cost": 2800,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      110,
+      111,
+      142,
+      149
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+25 Intelligence"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Enigmatic staff made of only the most expensive crystals."
   },
   {
+    "id": 53,
     "name": "Platemail",
-    "icon": "",
-    "basicCost": 1400,
+    "icon": "platemail.png",
+    "cost": 1400,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      114,
+      125,
+      126
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+10 Armor"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Thick metal plates that protect the entire upper body. Avoid dropping on feet."
   },
   {
+    "id": 54,
     "name": "Point Booster",
-    "icon": "",
-    "basicCost": 1200,
+    "icon": "point_booster.png",
+    "cost": 1200,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      75,
+      96,
+      99,
+      103
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+175 Mana",
+      "+175 Health"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A perfectly formed amethyst that nourishes body and mind when held."
   },
   {
+    "id": 55,
     "name": "Reaver",
-    "icon": "",
-    "basicCost": 2800,
+    "icon": "reaver.png",
+    "cost": 2800,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      121,
+      162,
+      166
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+25 Strength"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A massive axe capable of tearing whole mountains down."
   },
   {
+    "id": 56,
     "name": "Ring of Tarrasque",
-    "icon": "",
-    "basicCost": 1700,
+    "icon": "ring_of_tarrasque.png",
+    "cost": 1700,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      79,
+      88,
+      108,
+      121
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+12 Health Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "An ageless ring forged with an otherwise simple blood magic amplified by the presumed source of its key component."
   },
   {
+    "id": 57,
     "name": "Sacred Relic",
-    "icon": "",
-    "basicCost": 3400,
+    "icon": "sacred_relic.png",
+    "cost": 3400,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      138,
+      141,
+      143
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+55 Damage"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "An ancient weapon that often turns the tides of war."
   },
   {
+    "id": 58,
     "name": "Talisman of Evasion",
-    "icon": "",
-    "basicCost": 1300,
+    "icon": "talisman_of_evasion.png",
+    "cost": 1300,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      132,
+      143,
+      153
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+15% Evasion"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A necklace that allows you to anticipate enemy attacks."
   },
   {
+    "id": 59,
     "name": "Tiara of Selemene",
-    "icon": "",
-    "basicCost": 1700,
+    "icon": "tiara_of_selemene.png",
+    "cost": 1700,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      106,
+      108,
+      110
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+6 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A symbol of favor bestowed upon the high priestess of Selemene."
   },
   {
+    "id": 60,
     "name": "Ultimate Orb",
-    "icon": "",
-    "basicCost": 2800,
+    "icon": "ultimate_orb.png",
+    "cost": 2800,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      100,
+      120,
+      123,
+      124
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+15 All Attributes"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A mystical orb containing the essence of life."
   },
   {
+    "id": 61,
     "name": "Vitality Booster",
-    "icon": "",
-    "basicCost": 1000,
+    "icon": "vitality_booster.png",
+    "cost": 1000,
     "components": null,
-    "usedIn": null,
+    "usedIn": [
+      75,
+      109,
+      112,
+      118,
+      127
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+250 Health"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A ruby gemstone that has been passed down through generations of warrior kin."
   },
   {
+    "id": 62,
     "name": "Boots of Travel",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "boots_of_travel.png",
+    "cost": 2500,
+    "components": [
+      31
+    ],
+    "usedIn": [
+      172
+    ],
     "recipeCost": 2000,
-    "active": true
+    "stats": [
+      "+90 Movement Speed"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Winged boots that grant omnipresence."
   },
   {
+    "id": 63,
     "name": "Bracer",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "bracer.png",
+    "cost": 505,
+    "components": [
+      4,
+      7
+    ],
     "usedIn": null,
     "recipeCost": 210,
-    "active": true
+    "stats": [
+      "+5 Strength",
+      "+2 Agility",
+      "+2 Intelligence",
+      "+0.75 Health Regeneration",
+      "+50 Health"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "The bracer is a common choice to toughen up defenses and increase longevity."
   },
   {
+    "id": 64,
     "name": "Falcon Blade",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "falcon_blade.png",
+    "cost": 1125,
+    "components": [
+      34,
+      41,
+      14
+    ],
     "usedIn": null,
     "recipeCost": 250,
-    "active": true
+    "stats": [
+      "+200 Health",
+      "+1.8 Mana Regeneration",
+      "+14 Damage"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "An enchanted blade that long ago raised a hopeless urchin from pauper to king."
   },
   {
+    "id": 65,
     "name": "Hand of Midas",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "hand_of_midas.png",
+    "cost": 2200,
+    "components": [
+      19
+    ],
     "usedIn": null,
     "recipeCost": 1750,
-    "active": true
+    "stats": [
+      "+35 Attack Speed"
+    ],
+    "active": [
+      "Transmute"
+    ],
+    "passive": null,
+    "fluff": "Preserved through unknown magical means, the Hand of Midas is a weapon of greed, sacrificing animals to line the owner's pockets."
   },
   {
+    "id": 66,
     "name": "Magic Wand",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "magic_wand.png",
+    "cost": 460,
+    "components": [
+      37,
+      8,
+      8
+    ],
+    "usedIn": [
+      84
+    ],
     "recipeCost": 150,
-    "active": true
+    "stats": [
+      "+3 All Attributes"
+    ],
+    "active": [
+      "Energy Charge"
+    ],
+    "passive": null,
+    "fluff": "A simple wand used to channel magic energies, it is favored by apprentice wizards and great warlocks alike."
   },
   {
+    "id": 67,
     "name": "Mask of Madness",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "mask_of_madness.png",
+    "cost": 1900,
+    "components": [
+      38,
+      16
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+20 Damage"
+    ],
+    "active": [
+      "Berserk"
+    ],
+    "passive": [
+      "Lifesteal"
+    ],
+    "fluff": "Once this mask is worn, its bearer becomes an uncontrollable aggressive force."
   },
   {
+    "id": 68,
     "name": "Moon Shard",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "moon_shard.png",
+    "cost": 4000,
+    "components": [
+      51,
+      51
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+140 Attack Speed",
+      "+400 Bonus Night Vision"
+    ],
+    "active": [
+      "Consume"
+    ],
+    "passive": [
+      "Shade Sight"
+    ],
+    "fluff": "Said to be a tear from the lunar goddess Selemene."
   },
   {
+    "id": 69,
     "name": "Null Talisman",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "null_talisman.png",
+    "cost": 505,
+    "components": [
+      4,
+      9
+    ],
     "usedIn": null,
     "recipeCost": 210,
-    "active": true
+    "stats": [
+      "+5 Intelligence",
+      "+2 Strength",
+      "+2 Agility",
+      "+3% Max Mana",
+      "+1.0 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A small gemstone attached to several chains."
   },
   {
+    "id": 70,
     "name": "Oblivion Staff",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "oblivion_staff.png",
+    "cost": 1625,
+    "components": [
+      15,
+      41,
+      11
+    ],
+    "usedIn": [
+      107,
+      131,
+      148
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+10 Intelligence",
+      "+35 Attack Speed",
+      "+1.25 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Deceptively hidden as an ordinary staff, it is actually very powerful, much like the Eldritch who originally possessed it."
   },
   {
+    "id": 71,
     "name": "Orb of Corrosion",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "orb_of_corrosion.png",
+    "cost": 1050,
+    "components": [
+      25,
+      24,
+      1
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+7 Agility"
+    ],
+    "active": null,
+    "passive": [
+      "Corrosion"
+    ],
+    "fluff": "Seepage from the wounds of a warrior deity, sealed in an arcanist's orb following a campaign of vicious slaughter."
   },
   {
+    "id": 72,
     "name": "Perseverance",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "perseverance.png",
+    "cost": 1400,
+    "components": [
+      39,
+      44
+    ],
+    "usedIn": [
+      124,
+      125,
+      130,
+      139,
+      163
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+5.5 Health Regeneration",
+      "+2.25 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A gem that grants heart to the bearer."
   },
   {
+    "id": 73,
     "name": "Phase Boots",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "phase_boots.png",
+    "cost": 1450,
+    "components": [
+      31,
+      17,
+      14
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+50 Movement Speed",
+      "+18 Damage (MELEE)",
+      "+12 Damage (RANGED)",
+      "+4 Armor"
+    ],
+    "active": [
+      "Phase"
+    ],
+    "passive": null,
+    "fluff": "Boots that allow the wearer to travel between the ether."
   },
   {
+    "id": 74,
     "name": "Power Treads",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "power_treads.png",
+    "cost": 1400,
+    "components": [
+      31,
+      19,
+      2
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+45 Move Speed (Ranged Heroes)",
+      "+55 Move Speed (Melee Heroes)",
+      "+10 Selected Attribute",
+      "+25 Attack Speed"
+    ],
+    "active": [
+      "Switch Attribute"
+    ],
+    "passive": null,
+    "fluff": "A pair of tough-skinned boots that change to meet the demands of the wearer."
   },
   {
+    "id": 75,
     "name": "Soul Booster",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "soul_booster.png",
+    "cost": 3000,
+    "components": [
+      61,
+      50,
+      54
+    ],
+    "usedIn": [
+      97,
+      98,
+      106,
+      158
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+425 Health",
+      "+425 Mana"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Regain lost courage."
   },
   {
+    "id": 76,
     "name": "Soul Ring",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "soul_ring.png",
+    "cost": 805,
+    "components": [
+      28,
+      7,
+      7
+    ],
     "usedIn": null,
     "recipeCost": 350,
-    "active": true
+    "stats": [
+      "+6 Strength",
+      "+2 Armor"
+    ],
+    "active": [
+      "Sacrifice"
+    ],
+    "passive": null,
+    "fluff": "A ring that feeds on the souls of those who wear it."
   },
   {
+    "id": 77,
     "name": "Wraith Band",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "wraith_band.png",
+    "cost": 505,
+    "components": [
+      4,
+      12
+    ],
     "usedIn": null,
     "recipeCost": 210,
-    "active": true
+    "stats": [
+      "+5 Agility",
+      "+2 Strength",
+      "+2 Intelligence",
+      "+6 Attack Speed",
+      "+1.75 Armor"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "A circlet with faint whispers echoing about it."
   },
   {
+    "id": 78,
     "name": "Arcane Boots",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "arcane_boots.png",
+    "cost": 1500,
+    "components": [
+      31,
+      89,
+      47
+    ],
+    "usedIn": [
+      82
+    ],
     "recipeCost": 325,
-    "active": true
+    "stats": [
+      "+45 Movement Speed",
+      "+0.25 Mana Regeneration",
+      "+125 Mana"
+    ],
+    "active": [
+      "Replenish"
+    ],
+    "passive": [
+      "Basilius Aura"
+    ],
+    "fluff": "Magi equipped with these boots are valued in battle."
   },
   {
+    "id": 79,
     "name": "Boots of Bearing",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "boots_of_bearing.png",
+    "cost": 4225,
+    "components": [
+      92,
+      80,
+      56
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+8 Strength",
+      "+65 Movement Speed",
+      "+18 Health Regeneration"
+    ],
+    "active": [
+      "Endurance"
+    ],
+    "passive": [
+      "Swiftness Aura"
+    ],
+    "fluff": "Resplendent footwear fashioned for the ancient herald that first dared spread the glory of Stonehall beyond the original borders of its nascent claim."
   },
   {
+    "id": 80,
     "name": "Drum of Endurance",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "drum_of_endurance.png",
+    "cost": 1625,
+    "components": [
+      83,
+      2,
+      46
+    ],
+    "usedIn": [
+      79
+    ],
     "recipeCost": 525,
-    "active": true
+    "stats": [
+      "+8 Strength"
+    ],
+    "active": [
+      "Endurance"
+    ],
+    "passive": [
+      "Swiftness Aura"
+    ],
+    "fluff": "A relic that enchants the bodies of those around it for swifter movement in times of crisis."
   },
   {
+    "id": 81,
     "name": "Essence Distiller",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "essence_distiller.png",
+    "cost": 1775,
+    "components": [
+      93,
+      17,
+      47
+    ],
     "usedIn": null,
     "recipeCost": 200,
-    "active": true
+    "stats": [
+      "+1.75 Mana Regeneration",
+      "+3 All Attributes",
+      "+6 Armor",
+      "+150 Mana"
+    ],
+    "active": [
+      "Soul Release"
+    ],
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 82,
     "name": "Guardian Greaves",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "guardian_greaves.png",
+    "cost": 4450,
+    "components": [
+      86,
+      78
+    ],
     "usedIn": null,
     "recipeCost": 1175,
-    "active": true
+    "stats": [
+      "+50 Movement Speed",
+      "+5 Armor",
+      "+150 Mana",
+      "+1.0 Mana Regeneration"
+    ],
+    "active": [
+      "Mend"
+    ],
+    "passive": [
+      "Guardian Aura"
+    ],
+    "fluff": "One of many holy instruments constructed to honor the Omniscience."
   },
   {
+    "id": 83,
     "name": "Headdress",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "headdress.png",
+    "cost": 425,
+    "components": [
+      40
+    ],
+    "usedIn": [
+      80,
+      86
+    ],
     "recipeCost": 250,
-    "active": true
+    "stats": [
+      "+0.5 Health Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Regeneration Aura"
+    ],
+    "fluff": "Creates a soothing aura that restores allies in battle."
   },
   {
+    "id": 84,
     "name": "Holy Locket",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "holy_locket.png",
+    "cost": 2250,
+    "components": [
+      66,
+      5
+    ],
     "usedIn": null,
     "recipeCost": 1340,
-    "active": true
+    "stats": [
+      "+7 All Attributes"
+    ],
+    "active": [
+      "Energy Charge"
+    ],
+    "passive": [
+      "Holy Blessing"
+    ],
+    "fluff": "A prized relic long thought lost forever in a failed crusade."
   },
   {
+    "id": 85,
     "name": "Medallion of Courage",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "medallion_of_courage.png",
+    "cost": 975,
+    "components": [
+      17,
+      41,
+      24
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": null,
+    "active": [
+      "Valor"
+    ],
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 86,
     "name": "Mekansm",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "mekansm.png",
+    "cost": 1775,
+    "components": [
+      83,
+      17
+    ],
+    "usedIn": [
+      82
+    ],
     "recipeCost": 850,
-    "active": true
+    "stats": [
+      "+5 Armor"
+    ],
+    "active": [
+      "Restore"
+    ],
+    "passive": [
+      "Mekansm Aura"
+    ],
+    "fluff": "A glowing jewel formed out of assorted parts that somehow fit together perfectly."
   },
   {
+    "id": 87,
     "name": "Pavise",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "pavise.png",
+    "cost": 1350,
+    "components": [
+      47,
+      34,
+      28
+    ],
+    "usedIn": [
+      90
+    ],
     "recipeCost": 675,
-    "active": true
+    "stats": [
+      "+3 Armor",
+      "+175 Mana",
+      "+175 Health"
+    ],
+    "active": [
+      "Protect"
+    ],
+    "passive": null,
+    "fluff": "Devised by a wizard who made one too many enemies."
   },
   {
+    "id": 88,
     "name": "Pipe of Insight",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "pipe_of_insight.png",
+    "cost": 3725,
+    "components": [
+      56,
+      33,
+      43
+    ],
     "usedIn": null,
     "recipeCost": 675,
-    "active": true
+    "stats": [
+      "+14 Health Regeneration",
+      "+20% Magic Resistance"
+    ],
+    "active": [
+      "Barrier"
+    ],
+    "passive": [
+      "Insight Aura"
+    ],
+    "fluff": "A powerful artifact of mysterious origin, it creates barriers against magical forces."
   },
   {
+    "id": 89,
     "name": "Ring of Basilius",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "ring_of_basilius.png",
+    "cost": 425,
+    "components": [
+      41
+    ],
+    "usedIn": [
+      78,
+      94
+    ],
     "recipeCost": 250,
-    "active": true
+    "stats": [
+      "+0.25 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Basilius Aura"
+    ],
+    "fluff": "Ring given as a reward to the greatest mages."
   },
   {
+    "id": 90,
     "name": "Solar Crest",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "solar_crest.png",
+    "cost": 2575,
+    "components": [
+      87,
+      17,
+      46
+    ],
     "usedIn": null,
     "recipeCost": 500,
-    "active": true
+    "stats": [
+      "+7 Armor",
+      "+25 Movement Speed",
+      "+200 Mana",
+      "+200 Health"
+    ],
+    "active": [
+      "Shine"
+    ],
+    "passive": null,
+    "fluff": "A talisman forged to honor the daytime sky."
   },
   {
+    "id": 91,
     "name": "Spirit Vessel",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "spirit_vessel.png",
+    "cost": 2725,
+    "components": [
+      93,
+      6
+    ],
     "usedIn": null,
     "recipeCost": 900,
-    "active": true
+    "stats": [
+      "+1.75 Mana Regeneration",
+      "+10 All Attributes",
+      "+2 Armor"
+    ],
+    "active": [
+      "Soul Release"
+    ],
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 92,
     "name": "Tranquil Boots",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "tranquil_boots_active.png",
+    "cost": 900,
+    "components": [
+      31,
+      46,
+      40
+    ],
+    "usedIn": [
+      79
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+65 Movement Speed",
+      "+14 Health Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Break"
+    ],
+    "fluff": "While they increase the longevity of the wearer, this boot is not particularly reliable."
   },
   {
+    "id": 93,
     "name": "Urn of Shadows",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "urn_of_shadows.png",
+    "cost": 825,
+    "components": [
+      41,
+      28,
+      4
+    ],
+    "usedIn": [
+      81,
+      91
+    ],
     "recipeCost": 320,
-    "active": true
+    "stats": [
+      "+1.25 Mana Regeneration",
+      "+2 All Attributes",
+      "+2 Armor"
+    ],
+    "active": [
+      "Soul Release"
+    ],
+    "passive": null,
+    "fluff": "Contains the ashes of powerful demons."
   },
   {
+    "id": 94,
     "name": "Vladmir's Offering",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "vladmirs_offering.png",
+    "cost": 2200,
+    "components": [
+      117,
+      89,
+      38,
+      14
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+1 Armor",
+      "+0.75 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Vladmir's Aura"
+    ],
+    "fluff": "An eerie mask that is haunted with the malice of a fallen vampire."
   },
   {
+    "id": 95,
     "name": "Aether Lens",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "aether_lens.png",
+    "cost": 2275,
+    "components": [
+      50,
+      44
+    ],
     "usedIn": null,
     "recipeCost": 775,
-    "active": true
+    "stats": [
+      "+300 Mana",
+      "+2.5 Mana Regeneration",
+      "+225 Cast Range"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Polished with the incantation of his final breath, the gift of a dying mage to his sickly son."
   },
   {
+    "id": 96,
     "name": "Aghanim's Scepter",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "aghanims_scepter.png",
+    "cost": 4200,
+    "components": [
+      54,
+      13,
+      10,
+      3
+    ],
+    "usedIn": [
+      171
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+10 All Attributes",
+      "+175 Health",
+      "+175 Mana"
+    ],
+    "active": null,
+    "passive": [
+      "Ability Upgrade"
+    ],
+    "fluff": "The scepter of a wizard with demigod-like powers."
   },
   {
+    "id": 97,
     "name": "Bloodstone",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "bloodstone.png",
+    "cost": 4700,
+    "components": [
+      128,
+      75
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+650 Health",
+      "+450 Mana",
+      "+15 Intelligence",
+      "+20% Spell Lifesteal"
+    ],
+    "active": [
+      "Bloodpact"
+    ],
+    "passive": [
+      "Spell Weakness Aura"
+    ],
+    "fluff": "The Bloodstone's bright ruby color is unmistakable on the battlefield, as the owner seems to have infinite vitality and spirit."
   },
   {
+    "id": 98,
     "name": "Crella's Crozier",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "crellas_crozier.png",
+    "cost": 4800,
+    "components": [
+      36,
+      75
+    ],
     "usedIn": null,
     "recipeCost": 300,
-    "active": true
+    "stats": [
+      "+6 All Attributes",
+      "+450 Health",
+      "+450 Mana"
+    ],
+    "active": [
+      "Rite of Rumusque"
+    ],
+    "passive": [
+      "Putrefaction Aura"
+    ],
+    "fluff": null
   },
   {
+    "id": 99,
     "name": "Dagon",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "dagon.png",
+    "cost": 3050,
+    "components": [
+      54,
+      5,
+      47
+    ],
     "usedIn": null,
     "recipeCost": 1150,
-    "active": true
+    "stats": [
+      "+6 / 7 / 8 / 9 / 10 All Attributes",
+      "+200 / 210 / 220 / 230 / 240 Health",
+      "+350 / 375 / 400 / 425 / 450 Mana",
+      "+60 / 90 / 120 / 150 / 180 Cast Range"
+    ],
+    "active": [
+      "Energy Burst"
+    ],
+    "passive": null,
+    "fluff": "A lesser wand that grows in power the longer it is used, it brings magic to the fingertips of the user."
   },
   {
+    "id": 100,
     "name": "Ethereal Blade",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "ethereal_blade.png",
+    "cost": 5200,
+    "components": [
+      60,
+      36
+    ],
     "usedIn": null,
     "recipeCost": 900,
-    "active": true
+    "stats": [
+      "+24 All Attributes"
+    ],
+    "active": [
+      "Ether Blast"
+    ],
+    "passive": null,
+    "fluff": "A flickering blade of a ghastly nature, it is capable of dealing damage in both magical and physical planes."
   },
   {
+    "id": 101,
     "name": "Eul's Scepter of Divinity",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "euls_scepter_of_divinity.png",
+    "cost": 2600,
+    "components": [
+      13,
+      44,
+      46
+    ],
+    "usedIn": [
+      111
+    ],
     "recipeCost": 675,
-    "active": true
+    "stats": [
+      "+10 Intelligence",
+      "+2.5 Mana Regeneration",
+      "+20 Movement Speed"
+    ],
+    "active": [
+      "Cyclone"
+    ],
+    "passive": null,
+    "fluff": "A mysterious scepter passed down through the ages, its disruptive winds can be used for good or evil."
   },
   {
+    "id": 102,
     "name": "Force Staff",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "force_staff.png",
+    "cost": 2200,
+    "components": [
+      13,
+      34
+    ],
+    "usedIn": [
+      154
+    ],
     "recipeCost": 950,
-    "active": true
+    "stats": [
+      "+10 Intelligence",
+      "+175 Health"
+    ],
+    "active": [
+      "Force"
+    ],
+    "passive": null,
+    "fluff": "Allows you to manipulate others, for good or evil."
   },
   {
+    "id": 103,
     "name": "Gleipnir",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "gleipnir.png",
+    "cost": 4650,
+    "components": [
+      109,
+      54,
+      32
+    ],
     "usedIn": null,
     "recipeCost": 400,
-    "active": true
+    "stats": [
+      "+450 Health",
+      "+200 Mana",
+      "+12 Intelligence",
+      "+75 Area of Effect"
+    ],
+    "active": [
+      "Eternal Chains"
+    ],
+    "passive": null,
+    "fluff": "Bindings forged by impossible means to leash an ancient evil."
   },
   {
+    "id": 104,
     "name": "Glimmer Cape",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "glimmer_cape.png",
+    "cost": 2150,
+    "components": [
+      42,
+      43
+    ],
     "usedIn": null,
     "recipeCost": 800,
-    "active": true
+    "stats": [
+      "+20% Magic Resistance"
+    ],
+    "active": [
+      "Glimmer"
+    ],
+    "passive": null,
+    "fluff": "The stolen cape of a master illusionist."
   },
   {
+    "id": 105,
     "name": "Meteor Hammer",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "meteor_hammer.png",
+    "cost": 2850,
+    "components": [
+      156,
+      5
+    ],
     "usedIn": null,
     "recipeCost": 300,
-    "active": true
+    "stats": [
+      "+6 Strength",
+      "+6 Agility",
+      "+24 Intelligence",
+      "+10% Spell Amplification",
+      "+35% Mana Regen Amplification"
+    ],
+    "active": [
+      "Meteor Hammer"
+    ],
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 106,
     "name": "Octarine Core",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "octarine_core.png",
+    "cost": 4900,
+    "components": [
+      59,
+      75
+    ],
     "usedIn": null,
     "recipeCost": 200,
-    "active": true
+    "stats": [
+      "+25% Cooldown Reduction",
+      "+450 Health",
+      "+450 Mana",
+      "+6 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "At the core of spellcraft are spectrums only the very gifted can sense."
   },
   {
+    "id": 107,
     "name": "Orchid Malevolence",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "orchid_malevolence.png",
+    "cost": 3275,
+    "components": [
+      70,
+      18
+    ],
+    "usedIn": [
+      131
+    ],
     "recipeCost": 300,
-    "active": true
+    "stats": [
+      "+35 Attack Speed",
+      "+20 Damage",
+      "+2.5 Mana Regeneration",
+      "+12 Intelligence"
+    ],
+    "active": [
+      "Soul Burn"
+    ],
+    "passive": null,
+    "fluff": "A garnet rod constructed from the essence of a fire demon."
   },
   {
+    "id": 108,
     "name": "Refresher Orb",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "refresher_orb.png",
+    "cost": 5000,
+    "components": [
+      56,
+      59
+    ],
     "usedIn": null,
     "recipeCost": 1600,
-    "active": true
+    "stats": [
+      "+14 Health Regeneration",
+      "+7.0 Mana Regeneration"
+    ],
+    "active": [
+      "Reset Cooldowns"
+    ],
+    "passive": null,
+    "fluff": "A powerful artifact created for wizards."
   },
   {
+    "id": 109,
     "name": "Rod of Atos",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "rod_of_atos.png",
+    "cost": 2250,
+    "components": [
+      13,
+      61
+    ],
+    "usedIn": [
+      103
+    ],
     "recipeCost": 250,
-    "active": true
+    "stats": [
+      "+12 Intelligence",
+      "+275 Health"
+    ],
+    "active": [
+      "Cripple"
+    ],
+    "passive": null,
+    "fluff": "Atos, the Lord of Blight, has his essence stored in this deceptively simple wand."
   },
   {
+    "id": 110,
     "name": "Scythe of Vyse",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "scythe_of_vyse.png",
+    "cost": 5200,
+    "components": [
+      52,
+      59
+    ],
     "usedIn": null,
     "recipeCost": 700,
-    "active": true
+    "stats": [
+      "+30 Intelligence",
+      "+8.5 Mana Regeneration"
+    ],
+    "active": [
+      "Hex"
+    ],
+    "passive": null,
+    "fluff": "The most guarded relic among the cult of Vyse, it is the most coveted weapon among magi."
   },
   {
+    "id": 111,
     "name": "Wind Waker",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "wind_waker.png",
+    "cost": 6800,
+    "components": [
+      101,
+      52
+    ],
     "usedIn": null,
     "recipeCost": 1400,
-    "active": true
+    "stats": [
+      "+30 Movement Speed",
+      "+3.0 Mana Regeneration",
+      "+35 Intelligence"
+    ],
+    "active": [
+      "Cyclone"
+    ],
+    "passive": null,
+    "fluff": "Proof enough to some that unseen forces manipulate the happenings of the material plane."
   },
   {
+    "id": 112,
     "name": "Aeon Disk",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "aeon_disk.png",
+    "cost": 3000,
+    "components": [
+      61,
+      50
+    ],
     "usedIn": null,
     "recipeCost": 1200,
-    "active": true
+    "stats": [
+      "+250 Health",
+      "+300 Mana"
+    ],
+    "active": null,
+    "passive": [
+      "Combo Breaker"
+    ],
+    "fluff": null
   },
   {
+    "id": 113,
     "name": "Armlet of Mordiggian",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "armlet_of_mordiggian.png",
+    "cost": 2500,
+    "components": [
+      20,
+      19,
+      14
+    ],
     "usedIn": null,
     "recipeCost": 625,
-    "active": true
+    "stats": [
+      "+15 Damage",
+      "+25 Attack Speed",
+      "+6 Armor",
+      "+5 Health Regeneration"
+    ],
+    "active": [
+      "Unholy Strength"
+    ],
+    "passive": null,
+    "fluff": "Weapon of choice among brutes, the bearer sacrifices his life energy to gain immense strength and power."
   },
   {
+    "id": 114,
     "name": "Assault Cuirass",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "assault_cuirass.png",
+    "cost": 5125,
+    "components": [
+      53,
+      51,
+      117
+    ],
     "usedIn": null,
     "recipeCost": 1300,
-    "active": true
+    "stats": [
+      "+30 Attack Speed",
+      "+10 Armor"
+    ],
+    "active": null,
+    "passive": [
+      "Assault Aura"
+    ],
+    "fluff": "Forged in the depths of the nether reaches, this hellish mail provides an army with increased armor and attack speed."
   },
   {
+    "id": 115,
     "name": "Black King Bar",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "black_king_bar.png",
+    "cost": 4050,
+    "components": [
+      10,
+      23
+    ],
     "usedIn": null,
     "recipeCost": 1450,
-    "active": true
+    "stats": [
+      "+10 Strength",
+      "+24 Damage"
+    ],
+    "active": [
+      "Avatar"
+    ],
+    "passive": null,
+    "fluff": "A powerful staff imbued with the strength of giants."
   },
   {
+    "id": 116,
     "name": "Blade Mail",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "blade_mail.png",
+    "cost": 2400,
+    "components": [
+      16,
+      29
+    ],
     "usedIn": null,
     "recipeCost": 450,
-    "active": true
+    "stats": [
+      "+15 Damage",
+      "+7 Armor"
+    ],
+    "active": [
+      "Damage Return"
+    ],
+    "passive": [
+      "Damage Return"
+    ],
+    "fluff": "A razor-sharp coat of mail, it is the choice of selfless martyrs in combat."
   },
   {
+    "id": 117,
     "name": "Buckler",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "buckler.png",
+    "cost": 425,
+    "components": [
+      28
+    ],
+    "usedIn": [
+      94,
+      114
+    ],
     "recipeCost": 250,
-    "active": true
+    "stats": [
+      "+1 Armor"
+    ],
+    "active": null,
+    "passive": [
+      "Buckler Aura"
+    ],
+    "fluff": "A powerful shield that imbues the bearer with the strength of heroes past, it is capable of protecting entire armies in battle."
   },
   {
+    "id": 118,
     "name": "Consecrated Wraps",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "consecrated_wraps.png",
+    "cost": 2600,
+    "components": [
+      61,
+      43,
+      5
+    ],
     "usedIn": null,
     "recipeCost": 700,
-    "active": true
+    "stats": [
+      "+15% Magic Resistance",
+      "+6 All Attributes",
+      "+250 Health"
+    ],
+    "active": null,
+    "passive": [
+      "Hallowed"
+    ],
+    "fluff": null
   },
   {
+    "id": 119,
     "name": "Crimson Guard",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "crimson_guard.png",
+    "cost": 3725,
+    "components": [
+      127,
+      20
+    ],
     "usedIn": null,
     "recipeCost": 1050,
-    "active": true
+    "stats": [
+      "+250 Health",
+      "+12 Health Regeneration",
+      "+6 Armor"
+    ],
+    "active": [
+      "Guard"
+    ],
+    "passive": [
+      "Damage Block"
+    ],
+    "fluff": "A cuirass originally built to protect against the dreaded Year Beast."
   },
   {
+    "id": 120,
     "name": "Eye of Skadi",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "eye_of_skadi.png",
+    "cost": 5900,
+    "components": [
+      60,
+      60,
+      25
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+35 All Attributes"
+    ],
+    "active": null,
+    "passive": [
+      "Cold Attack"
+    ],
+    "fluff": "Extremely rare artifact, guarded by the azure dragons."
   },
   {
+    "id": 121,
     "name": "Heart of Tarrasque",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "heart_of_tarrasque.png",
+    "cost": 5100,
+    "components": [
+      56,
+      55
+    ],
     "usedIn": null,
     "recipeCost": 600,
-    "active": true
+    "stats": [
+      "+40 Strength",
+      "+1% Max Health Regen"
+    ],
+    "active": null,
+    "passive": [
+      "Behemoth's Blood"
+    ],
+    "fluff": "Preserved heart of an extinct monster, it bolsters the bearer's fortitude."
   },
   {
+    "id": 122,
     "name": "Helm of the Dominator",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "helm_of_the_dominator.png",
+    "cost": 2550,
+    "components": [
+      20,
+      5
+    ],
+    "usedIn": [
+      123
+    ],
     "recipeCost": 1125,
-    "active": true
+    "stats": [
+      "+6 All Attributes",
+      "+6 Armor",
+      "+6 Health Regeneration"
+    ],
+    "active": [
+      "Dominate"
+    ],
+    "passive": null,
+    "fluff": "The powerful headpiece of a dead necromancer."
   },
   {
+    "id": 123,
     "name": "Helm of the Overlord",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "helm_of_the_overlord.png",
+    "cost": 5650,
+    "components": [
+      122,
+      60
+    ],
     "usedIn": null,
     "recipeCost": 300,
-    "active": true
+    "stats": [
+      "+21 All Attributes",
+      "+7 Armor",
+      "+7 Health Regeneration"
+    ],
+    "active": [
+      "Dominate"
+    ],
+    "passive": null,
+    "fluff": "The powerful headpiece of an undead necromancer."
   },
   {
+    "id": 124,
     "name": "Linken's Sphere",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "linkens_sphere.png",
+    "cost": 4800,
+    "components": [
+      60,
+      72
+    ],
     "usedIn": null,
     "recipeCost": 600,
-    "active": true
+    "stats": [
+      "+16 All Attributes",
+      "+6.5 Health Regeneration",
+      "+4.25 Mana Regeneration"
+    ],
+    "active": [
+      "Transfer Spellblock"
+    ],
+    "passive": [
+      "Spellblock"
+    ],
+    "fluff": "This magical sphere once protected one of the most famous heroes in history."
   },
   {
+    "id": 125,
     "name": "Lotus Orb",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "lotus_orb.png",
+    "cost": 3850,
+    "components": [
+      72,
+      53,
+      50
+    ],
     "usedIn": null,
     "recipeCost": 250,
-    "active": true
+    "stats": [
+      "+10 Armor",
+      "+6.5 Health Regeneration",
+      "+4.0 Mana Regeneration",
+      "+250 Mana"
+    ],
+    "active": [
+      "Echo Shell"
+    ],
+    "passive": null,
+    "fluff": "The jewel at its center still reflects a pale image of its creator."
   },
   {
+    "id": 126,
     "name": "Shiva's Guard",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "shivas_guard.png",
+    "cost": 4500,
+    "components": [
+      53,
+      29,
+      32
+    ],
     "usedIn": null,
     "recipeCost": 1350,
-    "active": true
+    "stats": [
+      "+17 Armor",
+      "+75 Area of Effect"
+    ],
+    "active": [
+      "Arctic Blast"
+    ],
+    "passive": [
+      "Freezing Aura"
+    ],
+    "fluff": "Said to have belonged to a goddess, today it retains much of its former power."
   },
   {
+    "id": 127,
     "name": "Vanguard",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "vanguard.png",
+    "cost": 1700,
+    "components": [
+      61,
+      39
+    ],
+    "usedIn": [
+      119
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+250 Health",
+      "+4.5 Health Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Damage Block"
+    ],
+    "fluff": "A powerful shield that defends its wielder from even the most vicious of attacks."
   },
   {
+    "id": 128,
     "name": "Veil of Discord",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "veil_of_discord.png",
+    "cost": 1700,
+    "components": [
+      45,
+      11,
+      34
+    ],
+    "usedIn": [
+      97
+    ],
     "recipeCost": 350,
-    "active": true
+    "stats": [
+      "+175 Health",
+      "+10 Intelligence",
+      "+18% Spell Lifesteal"
+    ],
+    "active": [
+      "Spell Weakness"
+    ],
+    "passive": null,
+    "fluff": "The headwear of corrupt magi."
   },
   {
+    "id": 129,
     "name": "Abyssal Blade",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "abyssal_blade.png",
+    "cost": 6250,
+    "components": [
+      147,
+      164
+    ],
     "usedIn": null,
     "recipeCost": 1275,
-    "active": true
+    "stats": [
+      "+35 Damage",
+      "+26 Strength",
+      "+30% Slow Resistance",
+      "+20% Health Restoration"
+    ],
+    "active": [
+      "Overwhelm"
+    ],
+    "passive": [
+      "Bash"
+    ],
+    "fluff": "The lost blade of the Commander of the Abyss, this edge cuts into an enemy's soul."
   },
   {
+    "id": 130,
     "name": "Battle Fury",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "battle_fury.png",
+    "cost": 3900,
+    "components": [
+      72,
+      16,
+      16,
+      27
+    ],
     "usedIn": null,
     "recipeCost": 400,
-    "active": true
+    "stats": [
+      "+50 Damage",
+      "+7.5 Health Regeneration",
+      "+2.75 Mana Regeneration"
+    ],
+    "active": [
+      "Chop Tree"
+    ],
+    "passive": [
+      "Quell",
+      "Cleave"
+    ],
+    "fluff": "The bearer of this mighty axe gains the ability to cut down swaths of enemies at once."
   },
   {
+    "id": 131,
     "name": "Bloodthorn",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "bloodthorn.png",
+    "cost": 6400,
+    "components": [
+      107,
+      70,
+      22
+    ],
     "usedIn": null,
     "recipeCost": 600,
-    "active": true
+    "stats": [
+      "+25 Intelligence",
+      "+70 Attack Speed",
+      "+4 Mana Regeneration",
+      "+20 Damage"
+    ],
+    "active": [
+      "Soul Rend"
+    ],
+    "passive": [
+      "Pierce"
+    ],
+    "fluff": "A reviled blade that bites deeper with each wriggle of its victim's final throes."
   },
   {
+    "id": 132,
     "name": "Butterfly",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "butterfly.png",
+    "cost": 5450,
+    "components": [
+      49,
+      58,
+      18
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+35 Agility",
+      "+35% Evasion",
+      "+20% Base Attack Speed Percentage",
+      "+25 Damage"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Only the mightiest and most experienced of warriors can wield the Butterfly, but it provides incredible dexterity in combat."
   },
   {
+    "id": 133,
     "name": "Crystalys",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "crystalys.png",
+    "cost": 2000,
+    "components": [
+      18,
+      14
+    ],
+    "usedIn": [
+      134,
+      144
+    ],
     "recipeCost": 200,
-    "active": true
+    "stats": [
+      "+32 Damage"
+    ],
+    "active": null,
+    "passive": [
+      "Critical Strike"
+    ],
+    "fluff": "A blade forged from rare crystals, it seeks weak points in enemy armor."
   },
   {
+    "id": 134,
     "name": "Daedalus",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "daedalus.png",
+    "cost": 5100,
+    "components": [
+      133,
+      48
+    ],
     "usedIn": null,
     "recipeCost": 900,
-    "active": true
+    "stats": [
+      "+88 Damage"
+    ],
+    "active": null,
+    "passive": [
+      "Critical Strike"
+    ],
+    "fluff": "A weapon of incredible power that is difficult for even the strongest of warriors to control."
   },
   {
+    "id": 135,
     "name": "Desolator",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "desolator.png",
+    "cost": 3500,
+    "components": [
+      23,
+      23,
+      24
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+55 Damage"
+    ],
+    "active": null,
+    "passive": [
+      "Corruption",
+      "Soul Stealer"
+    ],
+    "fluff": "A wicked weapon, used in torturing political criminals."
   },
   {
+    "id": 136,
     "name": "Diffusal Blade",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "diffusal_blade.png",
+    "cost": 2500,
+    "components": [
+      3,
+      11
+    ],
+    "usedIn": [
+      137
+    ],
     "recipeCost": 1050,
-    "active": true
+    "stats": [
+      "+25 / 35 Agility",
+      "+10 / 15 Intelligence"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "An enchanted blade that allows the user to cut straight into the enemy's soul."
   },
   {
+    "id": 137,
     "name": "Disperser",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "disperser.png",
+    "cost": 6100,
+    "components": [
+      136,
+      49
+    ],
     "usedIn": null,
     "recipeCost": 800,
-    "active": true
+    "stats": [
+      "+40 Agility",
+      "+10 Intelligence"
+    ],
+    "active": [
+      "Suppress"
+    ],
+    "passive": [
+      "Manabreak"
+    ],
+    "fluff": "Once entrusted to an Apostle General of the Rumusque Faithful's expeditionary force."
   },
   {
+    "id": 138,
     "name": "Divine Rapier",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "divine_rapier.png",
+    "cost": 5600,
+    "components": [
+      57,
+      48
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+100 Damage"
+    ],
+    "active": [
+      "Transmute"
+    ],
+    "passive": [
+      "Everlasting"
+    ],
+    "fluff": "So powerful, it cannot have a single owner."
   },
   {
+    "id": 139,
     "name": "Mage Slayer",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "mage_slayer.png",
+    "cost": 3100,
+    "components": [
+      72,
+      33,
+      14,
+      26
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+20% Magic Resistance",
+      "+6 Health Regeneration",
+      "+2.5 Mana Regeneration",
+      "+15 Damage"
+    ],
+    "active": null,
+    "passive": [
+      "Mage Slayer"
+    ],
+    "fluff": "Forged by a secret order in The Third Age of Praxa'cia to fell the False King."
   },
   {
+    "id": 140,
     "name": "Monkey King Bar",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "monkey_king_bar.png",
+    "cost": 5000,
+    "components": [
+      48,
+      22,
+      15
+    ],
     "usedIn": null,
     "recipeCost": 900,
-    "active": true
+    "stats": [
+      "+50 Damage",
+      "+50 Attack Speed",
+      "+50 Attack Range (Melee Only)"
+    ],
+    "active": null,
+    "passive": [
+      "Pierce"
+    ],
+    "fluff": "A powerful staff used by a master warrior."
   },
   {
+    "id": 141,
     "name": "Nullifier",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "nullifier.png",
+    "cost": 4350,
+    "components": [
+      57,
+      29
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+75 Damage",
+      "+10 Armor"
+    ],
+    "active": [
+      "Nullify"
+    ],
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 142,
     "name": "Parasma",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "parasma.png",
+    "cost": 5975,
+    "components": [
+      148,
+      52
+    ],
     "usedIn": null,
     "recipeCost": 400,
-    "active": true
+    "stats": [
+      "+40 Intelligence",
+      "+40 Attack Speed",
+      "+7 Armor",
+      "+1.5 Mana Regeneration",
+      "+300 Projectile Speed"
+    ],
+    "active": null,
+    "passive": [
+      "Witch Blade",
+      "Magic Corruption"
+    ],
+    "fluff": "Warning: There is no antidote if picked up by the wrong end."
   },
   {
+    "id": 143,
     "name": "Radiance",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "radiance.png",
+    "cost": 4700,
+    "components": [
+      57,
+      58
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+55 Damage",
+      "+25% Evasion"
+    ],
+    "active": [
+      "Burn"
+    ],
+    "passive": null,
+    "fluff": "A divine weapon that causes damage and a bright burning effect that lays waste to nearby enemies."
   },
   {
+    "id": 144,
     "name": "Revenant's Brooch",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "revenants_brooch.png",
+    "cost": 3300,
+    "components": [
+      133,
+      45
+    ],
     "usedIn": null,
     "recipeCost": 650,
-    "active": true
+    "stats": [
+      "+35 Damage",
+      "+15% Spell Lifesteal"
+    ],
+    "active": null,
+    "passive": [
+      "Phantom Critical"
+    ],
+    "fluff": "The cursed brooch of a fallen guardian who stalks forever between the veil of life and death."
   },
   {
+    "id": 145,
     "name": "Shadow Blade",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "shadow_blade.png",
+    "cost": 3250,
+    "components": [
+      42,
+      15,
+      18
+    ],
+    "usedIn": [
+      146
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+25 Damage",
+      "+35 Attack Speed"
+    ],
+    "active": [
+      "Shadow Walk"
+    ],
+    "passive": null,
+    "fluff": "The blade of a fallen king, it allows you to move unseen and strike from the shadows."
   },
   {
+    "id": 146,
     "name": "Silver Edge",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "silver_edge.png",
+    "cost": 5700,
+    "components": [
+      145,
+      48
+    ],
     "usedIn": null,
     "recipeCost": 250,
-    "active": true
+    "stats": [
+      "+70 Damage",
+      "+35 Attack Speed"
+    ],
+    "active": [
+      "Shadow Walk"
+    ],
+    "passive": null,
+    "fluff": "Once used to slay an unjust king, only to have the kingdom erupt into civil war in the aftermath."
   },
   {
+    "id": 147,
     "name": "Skull Basher",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "skull_basher.png",
+    "cost": 2875,
+    "components": [
+      23,
+      2
+    ],
+    "usedIn": [
+      129
+    ],
     "recipeCost": 825,
-    "active": true
+    "stats": [
+      "+30 Damage",
+      "+10 Strength"
+    ],
+    "active": null,
+    "passive": [
+      "Bash"
+    ],
+    "fluff": "A feared weapon in the right hands, this maul's ability to shatter the defenses of its opponents should not be underestimated."
   },
   {
+    "id": 148,
     "name": "Witch Blade",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "witch_blade.png",
+    "cost": 2775,
+    "components": [
+      70,
+      17,
+      26
+    ],
+    "usedIn": [
+      142
+    ],
     "recipeCost": 300,
-    "active": true
+    "stats": [
+      "+40 Attack Speed",
+      "+12 Intelligence",
+      "+1.5 Mana Regeneration",
+      "+5 Armor",
+      "+300 Projectile Speed"
+    ],
+    "active": null,
+    "passive": [
+      "Witch Blade"
+    ],
+    "fluff": "A spiteful blade inadvertently possessed by the soul of its incautious creator."
   },
   {
+    "id": 149,
     "name": "Arcane Blink",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "arcane_blink.png",
+    "cost": 6800,
+    "components": [
+      30,
+      52
+    ],
     "usedIn": null,
     "recipeCost": 1750,
-    "active": true
+    "stats": [
+      "+25 Intelligence"
+    ],
+    "active": [
+      "Arcane Blink"
+    ],
+    "passive": null,
+    "fluff": "A revitalizing tool to help bear the weight of arcane expenditure."
   },
   {
+    "id": 150,
     "name": "Dragon Lance",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "dragon_lance.png",
+    "cost": 1900,
+    "components": [
+      3,
+      2
+    ],
+    "usedIn": [
+      154,
+      155
+    ],
     "recipeCost": 450,
-    "active": true
+    "stats": [
+      "+15 Agility",
+      "+10 Strength",
+      "+130 Attack Range (Ranged Only)"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "The forward charge of the wyvern host grants no quarter."
   },
   {
+    "id": 151,
     "name": "Echo Sabre",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "echo_sabre.png",
+    "cost": 2700,
+    "components": [
+      10,
+      16,
+      44
+    ],
+    "usedIn": [
+      152
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+20 Damage",
+      "+15 Strength",
+      "+1.75 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Echo Strike"
+    ],
+    "fluff": "A deceptively swift blade imbued with resonant magic."
   },
   {
+    "id": 152,
     "name": "Harpoon",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "harpoon.png",
+    "cost": 4700,
+    "components": [
+      151,
+      6
+    ],
     "usedIn": null,
     "recipeCost": 1000,
-    "active": true
+    "stats": [
+      "+25 Damage",
+      "+25 Strength",
+      "+10 Agility",
+      "+10 Intelligence",
+      "+2.0 Mana Regeneration"
+    ],
+    "active": [
+      "Draw Forth"
+    ],
+    "passive": [
+      "Echo Strike"
+    ],
+    "fluff": "A perfect solution for the flight of foes."
   },
   {
+    "id": 153,
     "name": "Heaven's Halberd",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "heavens_halberd.png",
+    "cost": 3400,
+    "components": [
+      58,
+      29,
+      39
+    ],
     "usedIn": null,
     "recipeCost": 450,
-    "active": true
+    "stats": [
+      "+9 Armor",
+      "+6 Health Regeneration",
+      "+25% Evasion"
+    ],
+    "active": [
+      "Disarm"
+    ],
+    "passive": null,
+    "fluff": "This halberd moves with the speed of a smaller weapon, allowing the bearer to win duels that a heavy edge would not."
   },
   {
+    "id": 154,
     "name": "Hurricane Pike",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "hurricane_pike.png",
+    "cost": 4450,
+    "components": [
+      102,
+      150
+    ],
     "usedIn": null,
     "recipeCost": 350,
-    "active": true
+    "stats": [
+      "+15 Intelligence",
+      "+200 Health",
+      "+20 Agility",
+      "+15 Strength",
+      "+130 Attack Range (Ranged Only)"
+    ],
+    "active": [
+      "Hurricane Thrust"
+    ],
+    "passive": null,
+    "fluff": "A legendary pike once held as royal sigil of the ancient wyvern riders."
   },
   {
+    "id": 155,
     "name": "Hydra's Breath",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "hydras_breath.png",
+    "cost": 5900,
+    "components": [
+      167,
+      150,
+      26
+    ],
     "usedIn": null,
     "recipeCost": 1100,
-    "active": true
+    "stats": [
+      "+15 Strength",
+      "+30 Agility",
+      "+25 Damage",
+      "+150 Attack Range (Ranged Only)"
+    ],
+    "active": null,
+    "passive": [
+      "Miasma",
+      "Polycephaly"
+    ],
+    "fluff": null
   },
   {
+    "id": 156,
     "name": "Kaya",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "kaya.png",
+    "cost": 2100,
+    "components": [
+      13,
+      11
+    ],
+    "usedIn": [
+      105,
+      157,
+      170
+    ],
     "recipeCost": 650,
-    "active": true
+    "stats": [
+      "+16 Intelligence",
+      "+10% Spell Amplification",
+      "+30% Mana Regen Amplification"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": null
   },
   {
+    "id": 157,
     "name": "Kaya and Sange",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "kaya_and_sange.png",
+    "cost": 4200,
+    "components": [
+      164,
+      156
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+16 Strength",
+      "+16 Intelligence",
+      "+25% Slow Resistance",
+      "+40% Mana Regen Amplification",
+      "+12% Spell Amplification",
+      "+20% Health Restoration",
+      "+25% Mana Cost/Mana Loss Reduction"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Two of three known items of unimaginable power that many believe were crafted at the same enchanter's forge."
   },
   {
+    "id": 158,
     "name": "Khanda",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "khanda.png",
+    "cost": 5600,
+    "components": [
+      163,
+      75
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+450 Health",
+      "+450 Mana",
+      "+8 All Attributes",
+      "+7 Health Regeneration",
+      "+3 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Empower Spell"
+    ],
+    "fluff": "A blade sharp enough to slice through magic itself."
   },
   {
+    "id": 159,
     "name": "Maelstrom",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "maelstrom.png",
+    "cost": 2950,
+    "components": [
+      23,
+      22,
+      19
+    ],
+    "usedIn": [
+      161
+    ],
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+25 Damage",
+      "+25 Attack Speed"
+    ],
+    "active": null,
+    "passive": [
+      "Chain Lightning"
+    ],
+    "fluff": "A hammer forged for the gods themselves, Maelstrom allows its user to harness the power of lightning."
   },
   {
+    "id": 160,
     "name": "Manta Style",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "manta_style.png",
+    "cost": 4650,
+    "components": [
+      169,
+      6
+    ],
     "usedIn": null,
     "recipeCost": 1550,
-    "active": true
+    "stats": [
+      "+10 Strength",
+      "+26 Agility",
+      "+10 Intelligence",
+      "+15 Attack Speed",
+      "+10% Movement Speed"
+    ],
+    "active": [
+      "Mirror Image"
+    ],
+    "passive": null,
+    "fluff": "An axe made of reflective materials that causes confusion amongst enemy ranks."
   },
   {
+    "id": 161,
     "name": "Mjollnir",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "mjollnir.png",
+    "cost": 5500,
+    "components": [
+      159,
+      51
+    ],
     "usedIn": null,
     "recipeCost": 550,
-    "active": true
+    "stats": [
+      "+25 Damage",
+      "+90 Attack Speed"
+    ],
+    "active": [
+      "Static Charge"
+    ],
+    "passive": [
+      "Chain Lightning"
+    ],
+    "fluff": "Thor's magical hammer, made for him by the dwarves Brok and Eitri."
   },
   {
+    "id": 162,
     "name": "Overwhelming Blink",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "overwhelming_blink.png",
+    "cost": 6800,
+    "components": [
+      30,
+      55
+    ],
     "usedIn": null,
     "recipeCost": 1750,
-    "active": true
+    "stats": [
+      "+25 Strength"
+    ],
+    "active": [
+      "Overwhelming Blink"
+    ],
+    "passive": null,
+    "fluff": "A horrifying dagger forged in the chaos maw and nigh untouchable by mortal hands."
   },
   {
+    "id": 163,
     "name": "Phylactery",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "phylactery.png",
+    "cost": 2600,
+    "components": [
+      6,
+      72
+    ],
+    "usedIn": [
+      158
+    ],
     "recipeCost": 200,
-    "active": true
+    "stats": [
+      "+6 All Attributes",
+      "+5.5 Health Regeneration",
+      "+2.25 Mana Regeneration"
+    ],
+    "active": null,
+    "passive": [
+      "Empower Spell"
+    ],
+    "fluff": "An amulet overflowing with powerful magics."
   },
   {
+    "id": 164,
     "name": "Sange",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "sange.png",
+    "cost": 2100,
+    "components": [
+      10,
+      2
+    ],
+    "usedIn": [
+      129,
+      157,
+      165
+    ],
     "recipeCost": 650,
-    "active": true
+    "stats": [
+      "+16 Strength",
+      "+25% Slow Resistance",
+      "+16% Health Restoration"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Sange is an unusually accurate weapon, seeking weak points automatically."
   },
   {
+    "id": 165,
     "name": "Sange and Yasha",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "sange_and_yasha.png",
+    "cost": 4200,
+    "components": [
+      169,
+      164
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+16 Strength",
+      "+16 Agility",
+      "+16% Status Resistance",
+      "+20 Attack Speed",
+      "+12% Movement Speed",
+      "+20% Health Restoration",
+      "+30% Slow Resistance"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Sange and Yasha, when attuned by the moonlight and used together, become a very powerful combination."
   },
   {
+    "id": 166,
     "name": "Satanic",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "satanic.png",
+    "cost": 5050,
+    "components": [
+      38,
+      18,
+      55
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+25 Strength",
+      "+25 Damage"
+    ],
+    "active": [
+      "Unholy Rage"
+    ],
+    "passive": [
+      "Lifesteal"
+    ],
+    "fluff": "Immense power at the cost of your soul."
   },
   {
+    "id": 167,
     "name": "Specialist's Array",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "specialists_array.png",
+    "cost": 2550,
+    "components": [
+      3,
+      16
+    ],
+    "usedIn": [
+      155
+    ],
     "recipeCost": 550,
-    "active": true
+    "stats": [
+      "+12 Agility",
+      "+20 Damage"
+    ],
+    "active": null,
+    "passive": [
+      "Splitshot"
+    ],
+    "fluff": "An impressive kit of trigger enhancements born in an aging assassin's idle mind."
   },
   {
+    "id": 168,
     "name": "Swift Blink",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "swift_blink.png",
+    "cost": 6800,
+    "components": [
+      30,
+      49
+    ],
     "usedIn": null,
     "recipeCost": 1750,
-    "active": true
+    "stats": [
+      "+25 Agility"
+    ],
+    "active": [
+      "Swift Blink"
+    ],
+    "passive": null,
+    "fluff": "A cunning blade able to anticipate and enable its bearer's movements."
   },
   {
+    "id": 169,
     "name": "Yasha",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
-    "usedIn": null,
+    "icon": "yasha.png",
+    "cost": 2100,
+    "components": [
+      3,
+      1
+    ],
+    "usedIn": [
+      160,
+      165,
+      170
+    ],
     "recipeCost": 650,
-    "active": true
+    "stats": [
+      "+16 Agility",
+      "+15 Attack Speed",
+      "+10% Movement Speed"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Yasha is regarded as the swiftest weapon ever created."
   },
   {
+    "id": 170,
     "name": "Yasha and Kaya",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "yasha_and_kaya.png",
+    "cost": 4200,
+    "components": [
+      156,
+      169
+    ],
     "usedIn": null,
     "recipeCost": null,
-    "active": true
+    "stats": [
+      "+16 Agility",
+      "+16 Intelligence",
+      "+20 Attack Speed",
+      "+40% Mana Regen Amplification",
+      "+12% Movement Speed",
+      "+12% Spell Amplification",
+      "+25% Cast Speed Bonus"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Yasha and Kaya when paired together share a natural resonance."
   },
   {
+    "id": 171,
     "name": "Aghanim's Blessing",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "aghanims_blessing.png",
+    "cost": 5800,
+    "components": [
+      96
+    ],
     "usedIn": null,
     "recipeCost": 1600,
-    "active": true
+    "stats": null,
+    "active": null,
+    "passive": [
+      "Ability Upgrade"
+    ],
+    "fluff": "The scepter of a wizard with demigod-like powers."
   },
   {
+    "id": 172,
     "name": "Boots of Travel 2",
-    "icon": "",
-    "basicCost": null,
-    "components": null,
+    "icon": "boots_of_travel_2.png",
+    "cost": 4500,
+    "components": [
+      62
+    ],
     "usedIn": null,
     "recipeCost": 2000,
-    "active": true
+    "stats": [
+      "+110 Movement Speed"
+    ],
+    "active": null,
+    "passive": null,
+    "fluff": "Winged boots that grant omnipresence."
   }
 ]

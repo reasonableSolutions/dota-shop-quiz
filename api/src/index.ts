@@ -42,11 +42,14 @@ app.patch('/item/update', async (req, res) => {
         items.map((item) =>
           tx.update(itemsTable).set({
             icon: item.icon,
-            basicCost: item.basicCost,
+            cost: item.cost,
             components: item.components,
             usedIn: item.usedIn,
             recipeCost: item.recipeCost,
+            stats: item.stats,
             active: item.active,
+            passive: item.passive,
+            fluff: item.fluff,
           }).where(eq(itemsTable.name, item.name))
         )
       );
