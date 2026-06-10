@@ -183,7 +183,7 @@
   }
 }
 
-.itembox {
+.item_row {
   display: flex;
   list-style: none;
   padding: 0;
