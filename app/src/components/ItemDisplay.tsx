@@ -32,7 +32,7 @@ const blankItem: Item = {
 function ItemDisplay() {
   const [item, setItem] = useState<Item | null>(null);
   const [fillers, setFillers] = useState<Item[]>([]);
-
+  const [selected, setSelected] = useState<Item[]>([])
 
   const getItems = () => {
     fetch('/startgame')
@@ -61,10 +61,10 @@ function ItemDisplay() {
         <img src={`/icons/${item.icon}`} alt={item.name} />
       </div>
       <ul className="item_row">
-        {answerSlots.map(c => <ItemContainer key={c} item={blankItem}/>)}
+        {answerSlots.map(c => <ItemContainer key={c} item={blankItem} onClick={() => console.log("clicked")}/>)}
       </ul>
       <ul className="item_row">
-        {fillers.map(f => <ItemContainer item={f}/>)}
+        {fillers.map(f => <ItemContainer key={f.id} item={f} onClick={() => console.log("clicked")}/>)}
       </ul>
       <button onClick={getItems}>New item</button>
     </div>
